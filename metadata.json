@@ -1,0 +1,5 @@
+{
+  "name": "AI Camera Angle Generator",
+  "description": "Upload a single reference image to automatically generate a series of shots with different camera angles: long shot, medium shot, close-up, and side shot, providing complete visual coverage of the scene.",
+  "requestFramePermissions": []
+}
